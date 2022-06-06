@@ -14,8 +14,8 @@ Currently the project is in early development; however, it is completely open so
 
 # Reference
 
-* [Alphabetical](keywords.md)
-* [Categories](categories.md)
+* [Alphabetical](Keywords)
+* [Categories](Categories)
 
 # Known Issues / Limitations
 
