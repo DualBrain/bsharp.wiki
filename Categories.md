@@ -2,7 +2,7 @@
  
 * [CLEAR](CLEAR) *statement* resets all variable values and array element values to 0 or null [strings](STRING) and closes all open files.
 * [DIM](DIM) *statement* dimensions(sizes) a [static](STATIC) array and defines the type.
-* [$DYNAMIC]($DYNAMIC) *metacommand* defines that all arrays are dynamic or changeable in size.
+* [$DYNAMIC](DYNAMIC) *metacommand* defines that all arrays are dynamic or changeable in size.
 * [ERASE](ERASE) (array statement) clears a [static](STATIC) array of all values and totally removes a [dynamic](DYNAMIC) array.
 * [LBOUND](LBOUND) *array function* returns the lowest valid index (lower boundary) of an [array](ARRAYS).
 * [OPTION BASE](OPTION_BASE) *statement* sets the default starting index of an array to 0 or 1.
@@ -49,8 +49,6 @@ See also: [Arrays](ARRAYS)
 |  a > b    | a is greater than b              |
 |  a <= b   | a is less than or equal to b     |
 |  a >= b   | a is greater than or equal to b  |
-
-See also: [Logical Operations](Keyword_Reference_-_By_usage#Logical_Bitwise_Operations) and [Relational Operations](Relational_Operations).
 
 ## Definitions and Variable Types
 
@@ -105,7 +103,7 @@ See also: [Logical Operations](Keyword_Reference_-_By_usage#Logical_Bitwise_Oper
 * [ON...GOSUB](ON_GOSUB) (event statement) branches to a line number or label according to a numerical ordered list of labels.
 * [ON...GOTO](ON_GOTO) (event statement) branches to a line number or label according to a numerical ordered list of labels.
 * [STOP](STOP) suspends event checking and remembers subsequent events that are executed when events are turned back on.
-* [TIMER](TIMER) *function* returns the number of seconds past the previous midnite.
+* [TIMER](TIMER) *function* returns the number of seconds past the previous midnight.
 * [TIMER *statement*](TIMER) enables, turns off or stops timer event trapping.
 * [WAIT](WAIT) *statement* normally used to delay program display execution during or after vertical retrace periods.
 
@@ -210,7 +208,7 @@ See also: [Logical Operations](Keyword_Reference_-_By_usage#Logical_Bitwise_Oper
 * [NOT](NOT) *operator* the bit is set when a bit is not set and not set when a bit is set.
 * [XOR](XOR) *operator* the bit is set when just one of the bits are set.
 
-## Mathimatical Functions and Operations
+## Mathematical Functions and Operations
 
 * [+ addition operation](PLUS)
 * [- subtraction or negation operation](MINUS)
@@ -220,7 +218,7 @@ See also: [Logical Operations](Keyword_Reference_-_By_usage#Logical_Bitwise_Oper
 * [^ exponential operation](HAT)
 * [MOD integer remainder operation](MOD)
 
-* [ABS](ABS) *function* returns the the positive value of a variable or literal numerical value.
+* [ABS](ABS) *function* returns the positive value of a variable or literal numerical value.
 * [ATN](ATN) *function* or arctangent returns the angle in radians of a numerical [tangent](TAN) value.
 * [CDBL](CDBL) *function* closest double rounding function
 * [CINT](CINT) *function* closest integer rounding function
@@ -280,7 +278,7 @@ See also: [Logical Operations](Keyword_Reference_-_By_usage#Logical_Bitwise_Oper
 * [LEN](LEN) *function* returns the byte size of strings or numerical variables.
 * [OCT$](OCT) *function* converts the [INTEGER](INTEGER) part of any value to octal [STRING](STRING) number value.
 * [RANDOMIZE](RANDOMIZE) *statement* seeds the [RND](RND) random number generation sequence.
-* [REDIM](REDIM) *statement* re-dimensions the number of elements in a [dynamic](DYNAMIC)(resizeable) [array](ARRAYS).
+* [REDIM](REDIM) *statement* re-dimensions the number of elements in a [dynamic](DYNAMIC)(resizable) [array](ARRAYS).
 * [RND](RND) *function* returns a randomly generated number from 0 to .9999999
 * [SGN](SGN) *function* returns the sign as -1 for negative, zero for 0 and 1 for positive numerical values.
 * [STR$](STR) *function* converts a numerical value to a [STRING](STRING) value.
@@ -320,8 +318,8 @@ See also: [Logical Operations](Keyword_Reference_-_By_usage#Logical_Bitwise_Oper
 * [CASE ELSE](CASE_ELSE) ([SELECT CASE](SELECT_CASE) statement) used in a SELECT CASE block to specify an alternative to other CASE values.
 * [CASE IS](CASE_IS) ([SELECT CASE](SELECT_CASE) statement) used within a SELECT CASE block to specify a conditional value of the compared variable.
 * [DO...LOOP](DO_LOOP) (loop statement) used in programs to repeat code or return to the start of a procedure.
-* [ELSE](ELSE) *statement* used in [IF...THEN](IF_THEN) statements to offer an alternative to other conditional statements.
-* [ELSEIF](ELSEIF) *statement* used in [IF...THEN](IF_THEN) block statements to offer an alternative conditional statement.
+* [ELSE](ELSE) *statement* used in [IF...THEN](IF...THEN) statements to offer an alternative to other conditional statements.
+* [ELSEIF](ELSEIF) *statement* used in [IF...THEN](IF...THEN) block statements to offer an alternative conditional statement.
 * [END](END) *statement* ENDs a conditional block statement, a sub-procedure or ends the program with "Press any key..."
 * [END IF](END_IF) (IF statement end) ENDs an IF statement block.
 * [ERROR](ERROR) (error statement) used to simulate an error in a program.
@@ -329,7 +327,7 @@ See also: [Logical Operations](Keyword_Reference_-_By_usage#Logical_Bitwise_Oper
 * [FOR...NEXT](FOR_NEXT) *statement* a counter loop procedure that repeats code a specified number of times.
 * [GOSUB](GOSUB) *statement* send the program to a designated line label procedure in the main module or a [SUB](SUB) procedure.
 * [GOTO](GOTO) *statement* sends the program to a designated line number or label.
-* [IF...THEN](IF_THEN) *statement* a conditional flow statement or block of statements.
+* [IF...THEN](IF...THEN) *statement* a conditional flow statement or block of statements.
 * [LOOP](LOOP) end of a [DO...LOOP](DO_LOOP) procedure that repeats code until or while a condition is true.
 * [RESUME](RESUME) (error statement) an error statement that can return the program to the NEXT code line or a specific line number.
 * [RETURN](RETURN) *statement* a sub-procedure statement that returns the program to the code immediately after the procedure call.
@@ -354,7 +352,7 @@ See also: [Logical Operations](Keyword_Reference_-_By_usage#Logical_Bitwise_Oper
 
 * [ASC *statement*](ASC) allows a program to change a character at any position of a predefined STRING.
 * [HEX$](HEX) *function* returns the base 16 hexadecimal representation of an [INTEGER](INTEGER) value as a [STRING](STRING).
-* [INSTR](INSTR) *function* searches for the first occurance of a search STRING within a string and returns the position.
+* [INSTR](INSTR) *function* searches for the first occurrence of a search STRING within a string and returns the position.
 * [LCASE$](LCASE) *function* changes the uppercase letters of a STRING to lowercase.
 * [LEFT$](LEFT) *function* returns a part of a STRING from the start a designated number of character places.
 * [LEN](LEN) *function* returns the number of bytes or characters in a [STRING](STRING) value.
