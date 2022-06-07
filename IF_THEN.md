@@ -1,5 +1,3 @@
-# IF...THEN
-
 Executes a statement or statement block depending on specified conditions.
 
 ```vb
