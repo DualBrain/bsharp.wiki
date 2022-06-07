@@ -36,7 +36,7 @@ END IF
 * Use [colons](COLON) to execute multiple statements in a single-line [IF](IF) statement.
 * **NOTE:** [STRING](STRING) values can only be evaluated in an [IF](IF) statement if a value is compared to a literal or [CHR$](CHR$) string value. Use [LEN](LEN) or [ASC](ASC) to compare strings numerically.
 
-### Example
+## Example
 
 ```vb
 
@@ -49,7 +49,7 @@ END IF
 
 ```
 
-### See Also
+## See Also
 
 * [ELSEIF](ELSEIF), [ELSE](ELSE)
 * [AND (boolean)](AND_(boolean)), [OR (boolean)](OR_(boolean))
