@@ -3,7 +3,7 @@
 * [ABS](ABS) *function* converts any negative numerical value to a positive value.
 * [ABSOLUTE](CALL_ABSOLUTE) *statement* is used to access computer interrupt registers.
 * [ACCESS](ACCESS_FILE) *file statement* sets the read and write access of a file when opened.
-* [AND](AND) *logical operator* is used to compare two numerical values bitwise or *conditional operator* is used to include another evaluation in an [IF...THEN](IF_THEN) or [Boolean](BOOLEAN) statement.
+* [AND](AND) *logical operator* is used to compare two numerical values bitwise or *conditional operator* is used to include another evaluation in an [IF...THEN](IF...THEN) or [Boolean](BOOLEAN) statement.
 * [APPEND](APPEND_FILE) *file mode* creates a new file or allows an existing file to have data added using [WRITE](WRITE_FILE) or [PRINT](PRINT_FILE)
 * [AS](AS) is used to denote a variable type or file number.
 * [ASC](ASC) *function* returns the [ASCII](ASCII) code number of a text [string](STRING) character.
@@ -70,10 +70,10 @@
  
 ## E
  
-* [ELSE](ELSE) ([IF...THEN](IF_THEN) statement) is used to direct program flow when no other condition is evaluated as true.
-* [ELSEIF](ELSEIF) ([IF...THEN](IF_THEN) statement) is used with [THEN](THEN) to set alternate conditional evaluations.
+* [ELSE](ELSE) ([IF...THEN](IF...THEN) statement) is used to direct program flow when no other condition is evaluated as true.
+* [ELSEIF](ELSEIF) ([IF...THEN](IF...THEN) statement) is used with [THEN](THEN) to set alternate conditional evaluations.
 * [END](END) *statement* sets the end of a program, sub-procedure, statement block, [DECLARE LIBRARY](DECLARE_LIBRARY) or [TYPE](TYPE) definition.
-* [END IF](IF_THEN) *statement* [ENDs](END) an IF_THEN conditional block statement using more than one line of code.
+* [END IF](IF...THEN) *statement* [ENDs](END) an IF...THEN conditional block statement using more than one line of code.
 * [ENVIRON](ENVIRON) *statement* temporarily sets an environmental key/pair value.
 * [ENVIRON$](ENVIRON) *function* returns a specified string setting or numerical position as an environmental [STRING](STRING) value.
 * [EOF](EOF) (file function) returns -1 when a file [INPUT](INPUT_FILE) or [GET](GET) has reached the end of a file.
@@ -112,7 +112,7 @@
  
 ## I
  
-* [IF...THEN](IF_THEN) *statement* a conditional block statement used control program flow.
+* [IF...THEN](IF...THEN) *statement* a conditional block statement used control program flow.
 * [IMP](IMP) *logic operator* is used to compare two numerical values bitwise.
 * [$INCLUDE](INCLUDE) ([Metacommand](METACOMMAND)) designates a text code library file to include with the program.
 * [INKEY$](INKEY) *function* [ASCII](ASCII) returns a [string](STRING) value entry from the keyboard.
@@ -196,7 +196,7 @@
 * [OPEN](OPEN_FILE) (file statement) opens a file name for an access mode with a specific file number.
 * [OPEN COM](OPEN_COM) *statement* opens a serial communication port for access at a certain speed and mode.
 * [OPTION BASE](OPTION_BASE) *statement* can set the lower boundary of all arrays to 1.
-* [OR](OR) *logic operator* is used to compare two numerical values bitwise or *conditonal operator* is used to include an alternative evaluation in an [IF...THEN](IF_THEN) or [Boolean](BOOLEAN) statement.
+* [OR](OR) *logic operator* is used to compare two numerical values bitwise or *conditonal operator* is used to include an alternative evaluation in an [IF...THEN](IF...THEN) or [Boolean](BOOLEAN) statement.
 * [OUT](OUT) *statement* writes numerical data to a specified register port.
 * [OUTPUT](OUTPUT_FILE) *file mode* creates a new file or clears all data from an existing file to acess the file sequencially.
  
@@ -280,7 +280,7 @@
  
 * [TAB](TAB) *function* moves a designated number of columns on the [screen](SCREEN).
 * [TAN](TAN) *function* returns the ratio of [SINe](SIN) to [COSine](COS) or tangent value of an angle measured in radians.
-* [THEN](THEN) ([IF...THEN](IF_THEN) keyword) must be used in a one line [IF...THEN](IF_THEN) program flow statement.
+* [THEN](THEN) ([IF...THEN](IF...THEN) keyword) must be used in a one line [IF...THEN](IF...THEN) program flow statement.
 * [TIME$](TIME) *function* returns the present time setting of the Operating System as a format hh:mm:ss [STRING](STRING).
 * [TIMER](TIMER) *function* returns the number of seconds since midnight as a [SINGLE](SINGLE) value.
 * [TIMER *statement*](TIMER) events based on the designated time interval and timer number.
