@@ -26,6 +26,16 @@ END IF
 
 ```
 
+* The *conditionStatement* evaluation by [IF](IF) must be true (-1) or a **non-zero numerical value** for the [THEN](THEN) {code} to be executed.
+* Multiple conditional evaluations can be made using inclusive [AND](AND_(boolean)) or alternative [OR](OR_(boolean)) conditional expressions.
+[THEN](THEN) is not required when [GOTO](GOTO) is used to send program flow to a line number or label.
+* [IF](IF) statements can also have alternative evaluations using [ELSEIF](ELSEIF) and [ELSE](https://wiki.qb64.dev/qb64wiki/index.php/ELSE) conditions.
+* When the [IF](IF) statement and/or code to be run is more than code line, an [END IF](END_IF) statement must be used.
+* With multiple code lines to run, end the IF statement with THEN and place all of the code on lines below that line.
+* Multiple code line block statements require that the IF...THEN, [ELSEIF](ELSEIF), [ELSE](ELSE) and [END IF](END_IF) be on separate lines.
+* Use [colons](COLON) to execute multiple statements in a single-line [IF](IF) statement.
+* **NOTE:** [STRING](STRING) values can only be evaluated in an [IF](IF) statement if a value is compared to a literal or [CHR$](CHR$) string value. Use [LEN](LEN) or [ASC](ASC) to compare strings numerically.
+
 ### Example
 
 ```vb
@@ -38,18 +48,6 @@ ELSE
 END IF
 
 ```
-
-### Notes
-
-* The *conditionStatement* evaluation by [IF](IF) must be true (-1) or a **non-zero numerical value** for the [THEN](THEN) {code} to be executed.
-* Multiple conditional evaluations can be made using inclusive [AND](AND_(boolean)) or alternative [OR](OR_(boolean)) conditional expressions.
-[THEN](THEN) is not required when [GOTO](GOTO) is used to send program flow to a line number or label.
-* [IF](IF) statements can also have alternative evaluations using [ELSEIF](ELSEIF) and [ELSE](https://wiki.qb64.dev/qb64wiki/index.php/ELSE) conditions.
-* When the [IF](IF) statement and/or code to be run is more than code line, an [END IF](END_IF) statement must be used.
-* With multiple code lines to run, end the IF statement with THEN and place all of the code on lines below that line.
-* Multiple code line block statements require that the IF...THEN, [ELSEIF](ELSEIF), [ELSE](ELSE) and [END IF](END_IF) be on separate lines.
-* Use [colons](COLON) to execute multiple statements in a single-line [IF](IF) statement.
-* **NOTE:** [STRING](STRING) values can only be evaluated in an [IF](IF) statement if a value is compared to a literal or [CHR$](CHR$) string value. Use [LEN](LEN) or [ASC](ASC) to compare strings numerically.
 
 ### See Also
 
