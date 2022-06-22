@@ -1,175 +1,174 @@
 ## A
 
-* [ABS](abs)
-* [ASC](asc)
-* [ATN](atn)
+* [ABS](ABS)
+* [ASC](ASC)
+* [ATN](ATN)
 
 ## C
  
-* [CDBL](cdbl)
-* [CHDIR](chdir)
-* [CHR$](chr)
-* [CINT](cint)
-* [CLEAR](clear)
-* [CLNG](clng)
-* [CLOSE](close)
-* [CLS](cls)
-* [COMMON](common)
-* [COS](cos)
-* [CSNG](csng)
-* [CVD](cvd)
-* [CVI](cvi)
-* [CVS](cvs)
+* [CDBL](CDBL)
+* [CHDIR](CHDIR)
+* [CHR$](CHR$)
+* [CINT](CINT)
+* [CLEAR](CLEAR)
+* [CLOSE](CLOSE)
+* [CLS](CLS)
+* [COMMON](COMMON)
+* [COS](COS)
+* [CSNG](CSNG)
+* [CVD](CVD)
+* [CVI](CVI)
+* [CVS](CVS)
  
 ## D
 
-* [DATA](data)
-* [DATE$](date$)
-* [DEF FN](def-fn)
-* [DEFDBL](defdbl)
-* [DEFINT](defint)
-* [DEFSNG](defsng)
-* [DEFSTR](defstr)
-* [DIM](dim)
-* [DO...LOOP](do...loop)
+* [DATA](DATA)
+* [DATE$](DATE$)
+* [DEF FN](DEF-FN)
+* [DEFDBL](DEFDBL)
+* [DEFINT](DEFINT)
+* [DEFSNG](DEFSNG)
+* [DEFSTR](DEFSTR)
+* [DIM](DIM)
+* [DO...LOOP](DO...LOOP)
  
 ## E
  
-* [END](end)
-* [ENVIRON](environ)
-* [ENVIRON$](environ$)
-* [EOF](eof)
-* [ERASE](erase)
-* [EQV](eqv)
-* [ERL](erl)
-* [ERR](err)
-* [ERROR](error)
-* [EXP](exp)
+* [END](END)
+* [ENVIRON](ENVIRON)
+* [ENVIRON$](ENVIRON$)
+* [EOF](EOF)
+* [ERASE](ERASE)
+* [EQV](EQV)
+* [ERL](ERL)
+* [ERR](ERR)
+* [ERROR](ERROR)
+* [EXP](EXP)
  
 ## F
  
-* [FIELD](field)
-* [FIX](fix)
-* [FOR...NEXT](for...next)
-* [FRE](fre)
+* [FIELD](FIELD)
+* [FIX](FIX)
+* [FOR...NEXT](FOR...NEXT)
+* [FRE](FRE)
  
 ## G
  
-* [GET](get)
-* [GOSUB](gosub)
-* [GOTO](goto)
+* [GET](GET)
+* [GOSUB](GOSUB)
+* [GOTO](GOTO)
  
 ## H
  
-* [HEX$](hex$)
+* [HEX$](HEX$)
  
 ## I
  
-* [IF...THEN](if...then)
-* [IMP](imp)
-* [INPUT#](input#)
-* [INPUT$](input$)
-* [INSTR](instr)
-* [INT](int)
+* [IF...THEN](IF...THEN)
+* [IMP](IMP)
+* [INPUT#](INPUT#)
+* [INPUT$](INPUT$)
+* [INSTR](INSTR)
+* [INT](INT)
  
 ## K
  
-* [KILL](kill)
+* [KILL](KILL)
  
 ## L
  
-* [LBOUND](lbound)
-* [LCASE$](lcase$)
-* [LEFT$](left$)
-* [LEN](len)
-* [LET](let)
-* [LINE INPUT#](line-input#)
-* [LOC](loc)
-* [LOCK](lock)
-* [LOF](lof)
-* [LOG](log)
-* [LSET](lset)
+* [LBOUND](LBOUND)
+* [LCASE$](LCASE$)
+* [LEFT$](LEFT$)
+* [LEN](LEN)
+* [LET](LET)
+* [LINE INPUT#](LINE-INPUT#)
+* [LOC](LOC)
+* [LOCK](LOCK)
+* [LOF](LOF)
+* [LOG](LOG)
+* [LSET](LSET)
  
 ## M
  
-* [MID$](mid$)
-* [MKD$](mkd$)
-* [MKDIR](mkdir)
-* [MKI$](mki$)
-* [MKS$](mks$)
-* [MOD](mod)
+* [MID$](MID$)
+* [MKD$](MKD$)
+* [MKDIR](MKDIR)
+* [MKI$](MKI$)
+* [MKS$](MKS$)
+* [MOD](MOD)
  
 ## N
  
-* [NAME](name)
-* [NOT](not)
+* [NAME](NAME)
+* [NOT](NOT)
  
 ## O
  
-* [OCT$](oct$)
-* [ON ERROR GOTO](on-error-goto)
-* [ON...GOSUB](on...gosub)
-* [ON...GOTO](on...goto)
-* [OPEN](open)
-* [OPTION BASE](option-base)
-* [OR](or)
+* [OCT$](OCT$)
+* [ON ERROR GOTO](ON-ERROR-GOTO)
+* [ON...GOSUB](ON...GOSUB)
+* [ON...GOTO](ON...GOTO)
+* [OPEN](OPEN)
+* [OPTION BASE](OPTION-BASE)
+* [OR](OR)
  
 ## P
  
-* [PUT](put)
+* [PUT](PUT)
  
 ## R
 
-* [RANDOMIZE](randomize)
-* [READ](read)
-* [REM](rem)
-* [RESTORE](restore)
-* [RESUME](resume)
-* [RETURN](return)
-* [RIGHT$](right$)
-* [RMDIR](rmdir)
-* [RND](rnd)
-* [RSET](rset)
-* [RTRIM$](rtrim$)
+* [RANDOMIZE](RANDOMIZE)
+* [READ](READ)
+* [REM](REM)
+* [RESTORE](RESTOR)
+* [RESUME](RESUME)
+* [RETURN](RETURN)
+* [RIGHT$](RIGHT$)
+* [RMDIR](RMDIR)
+* [RND](RND)
+* [RSET](RSET)
+* [RTRIM$](RTRIM$)
  
 ## S
  
-* [SGN](sgn)
-* [SIN](sin)
-* [SLEEP](sleep)
-* [SPACE$](space$)
-* [SPC](spc)
-* [SQR](sqr)
-* [STOP](stop)
-* [STR$](str$)
-* [STRING$](string$)
-* [SWAP](swap)
+* [SGN](SGN)
+* [SIN](SIN)
+* [SLEEP](SLEEP)
+* [SPACE$](SPACE$)
+* [SPC](SPC)
+* [SQR](SQR)
+* [STOP](STOP)
+* [STR$](STR$)
+* [STRING$](STRING$)
+* [SWAP](SWAP)
  
 ## T
  
-* [TAB](tab)
-* [TAN](tan)
-* [TIME$](time$)
-* [TIMER](timer)
-* [TRON](tron)
-* [TROFF](troff)
+* [TAB](TAB)
+* [TAN](TAN)
+* [TIME$](TIME$)
+* [TIMER](TIMER)
+* [TRON](TRON)
+* [TROFF](TROFF)
 
 ## U
  
-* [UBOUND](ubound)
-* [UCASE$](ucase$)
-* [UNLOCK](unlock)
+* [UBOUND](UBOUND)
+* [UCASE$](UCASE$)
+* [UNLOCK](UNLOCK)
  
 ## V
  
-* [VAL](val)
+* [VAL](VAL)
  
 ## W
  
-* [WHILE...WEND](while...wend)
-* [WIDTH#](width#)
-* [WRITE#](write#)
+* [WHILE...WEND](WHILE...WEND)
+* [WIDTH#](WIDTH#)
+* [WRITE#](WRITE#)
  
 ## X
  
-* [XOR](xor)
+* [XOR](XOR)
