@@ -1,35 +1,11 @@
-The `ABS` function returns the unsigned numerical value of a varaible or literal value.
+`ABS(n)`
 
-## Syntax
+To return the absolute value of the expression `n`. `n` must be a numeric expression.
 
-```vb
-
-positive = ABS(numericalValue)
-
-```
-
-## Description
-
-* `ABS` always returns positive numerical values. The value can be any numerical type.
-* Often used to keep a value positive when necessary in a program.
-* Use [SGN](SGN) to determine a value's sign when necessary.
-
-## Example
-
-Finding the absolute value of positive and negative numerical values.
+**Example:**
 
 ```vb
-
-a = -6
-b = -7
-c = 8
-IF a < 0 THEN a = ABS(a)
-b = ABS(b)
-c = ABS(c)
-PRINT a, b, c 
-
+PRINT ABS(7*(-5))
 ```
 
-## See Also
-
-* [SGN](SGN), [DIM](DIM)
+Prints `35` as the result of the action.
