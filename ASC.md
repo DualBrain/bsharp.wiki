@@ -13,4 +13,4 @@ PRINT ASC(X$)
 
 **See Also:**
 
-* [PRINT](print)
+* [PRINT](PRINT)

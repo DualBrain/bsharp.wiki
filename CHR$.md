@@ -18,4 +18,4 @@ This command prints a carriage return.
 
 **See Also:**
 
-* [PRINT](print)
+* [PRINT](PRINT)

@@ -12,4 +12,4 @@ PRINT CINT(45.67)
 
 **See Also:**
 
-* [PRINT](print)
+* [PRINT](PRINT)
