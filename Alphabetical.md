@@ -148,22 +148,51 @@
 ## O
  
 * [OCT$](OCT$)
+* [ON COM(n)](ON-COM(n))
+* [ON KEY(n)](ON-KEY(n))
+* [ON PEN](ON-PEN)
+* [ON PLAY(n)](ON-PLAY(n))
+* [ON STRIG(n)](ON-STRIG(n))
+* [ON TIMER(n)](ON-TIMER(n))
 * [ON ERROR GOTO](ON-ERROR-GOTO)
 * [ON...GOSUB](ON...GOSUB)
 * [ON...GOTO](ON...GOTO)
 * [OPEN](OPEN)
+* [OPEN "COM(n)](OPEN-COM(n))
 * [OPTION BASE](OPTION-BASE)
 * [OR](OR)
+* [OUT](OUT)
  
 ## P
- 
+
+* [PAINT](PAINT)
+* [PALETTE](PALETTE)
+* [PALETTE USING](PALETTE-USING)
+* [PCOPY](PCOPY)
+* [PEEK](PEEK)
+* [PEN](PEN)
+* [PLAY](PLAY)
+* [PLAY(n)](PLAY(n))
+* [PMAP](PMAP)
+* [POINT](POINT)
+* [POKE](POKE)
+* [POS](POS)
+* [PRESET](PRESET)
+* [PSET](PSET)
+* [PRINT](PRINT)
+* [PRINT USING](PRINT-USING)
+* [PRINT#](PRINT#)
+* [PRINT# USING](PRINT#-USING)
 * [PUT](PUT)
+* [PUT#](PUT#)
  
 ## R
 
 * [RANDOMIZE](RANDOMIZE)
 * [READ](READ)
 * [REM](REM)
+* [RENUM](RENUM)
+* [RESET](RESET)
 * [RESTORE](RESTOR)
 * [RESUME](RESUME)
 * [RETURN](RETURN)
@@ -172,19 +201,29 @@
 * [RND](RND)
 * [RSET](RSET)
 * [RTRIM$](RTRIM$)
+* [RUN](RUN)
  
 ## S
  
+* [SAVE](SAVE)
+* [SCREEN](SCREEN)
+* [SCREEN Function](SCREEN-Function)
 * [SGN](SGN)
+* [SHELL](SHELL)
 * [SIN](SIN)
+* [SOUND](SOUND)
 * [SLEEP](SLEEP)
 * [SPACE$](SPACE$)
 * [SPC](SPC)
 * [SQR](SQR)
+* [STICK](STICK)
 * [STOP](STOP)
 * [STR$](STR$)
+* [STRIG](STRIG)
+* [STRIG(n)](STRIG(n))
 * [STRING$](STRING$)
 * [SWAP](SWAP)
+* [SYSTEM](SYSTEM)
  
 ## T
  
@@ -200,15 +239,24 @@
 * [UBOUND](UBOUND)
 * [UCASE$](UCASE$)
 * [UNLOCK](UNLOCK)
+* [USR](USR)
  
 ## V
  
 * [VAL](VAL)
+* [VARPTR](VARPTR)
+* [VARPTR$](VARPTR$)
+* [VIEW](VIEW)
+* [VIEW PRINT](VIEW-PRINT)
  
 ## W
- 
+
+* [WAIT](WAIT)
 * [WHILE...WEND](WHILE...WEND)
+* [WIDTH](WIDTH)
 * [WIDTH#](WIDTH#)
+* [WINDOW](WINDOW)
+* [WRITE](WRITE)
 * [WRITE#](WRITE#)
  
 ## X
