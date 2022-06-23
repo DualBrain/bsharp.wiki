@@ -1,21 +1,25 @@
+To exchange the values of two variables.
+
+## Syntax
+
 `SWAP variable1,variable2`
 
-To exchange the values of two variables.
+## Comments
 
 Any type variable may be swapped (integer, single-precision, double-precision, string), but the two variables must be of the same type or a `Type mismatch` error results.
 
-```vb
-A$ = "ONE ": B$ = "ALL ": C$ = "FOR "
-PRINT A$ C$ B$
-SWAP A$, B$
-PRINT A$ C$ B$
-```
+## Example
 
-Outputs:
+```vb
+10 A$ = "ONE ": B$ = "ALL ": C$ = "FOR "
+20 PRINT A$ C$ B$
+30 SWAP A$, B$
+40 PRINT A$ C$ B$
+```
 
 ```text
 ONE FOR ALL
 ALL FOR ONE
 ```
 
-The line containining `SWAP` swaps the values in the `A$` and `B$` strings.
+Line 30 swaps the values in the *A$* and *B$* strings.

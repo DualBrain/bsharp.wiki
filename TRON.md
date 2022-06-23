@@ -1,13 +1,19 @@
+To trace the execution of program statements.
+
+## Syntax
+
 `TRON`
 `TROFF`
 
-To trace the execution of program statements.
+## Comments
 
 As an aid in debugging, the `TRON` (trace on) command enables a trace flag that prints each line number of the program as it is executed. The numbers appear enclosed in square brackets.
 
 `TRON` may be executed in either the direct or indirect mode.
 
 The trace flag is disabled with the `TROFF` (trace off) command.
+
+## Example
 
 ```vb
 05 TRON
@@ -20,8 +26,6 @@ The trace flag is disabled with the `TROFF` (trace off) command.
 75 TROFF
 70 END
 ```
-
-Outputs:
 
 ```text
 [10][20][30][40] 1 10 20

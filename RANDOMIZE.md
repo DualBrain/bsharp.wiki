@@ -1,17 +1,24 @@
-`RANDOMIZE expression`
-`RANDOMIZE TIMER`
-
 To reseed the random number generator.
 
-If the random number generator is not reseeded, the `RND` function returns the same sequence of random numbers each time the program is run.
+## Syntax
 
-To change the sequence of random numbers every time the program is run, place a `RANDOMIZE` statement at the beginning of the program, and change the argument with each run (see `RND` function).
+`RANDOMIZE expression`
 
-RANDOMIZE `expression` will not force floating-point values to integer. `expression` may be any numeric formula.
+`RANDOMIZE TIMER`
+
+## Comments
+
+If the random number generator is not reseeded, the [RND](RND) function returns the same sequence of random numbers each time the program is run.
+
+To change the sequence of random numbers every time the program is run, place a `RANDOMIZE` statement at the beginning of the program, and change the argument with each run (see [RND](RND) function).
+
+`RANDOMIZE expression` will not force floating-point values to integer. *expression* may be any numeric formula.
 
 ```vb
 RANDOMIZE TIMER 
 ```
+
+## Examples
 
 The internal clock can be set at intervals.
 

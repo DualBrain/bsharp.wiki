@@ -1,9 +1,16 @@
+To continue program execution after an error-recovery procedure has been performed.
+
+## Syntax
+
 `RESUME`
+
 `RESUME 0`
+
 `RESUME NEXT`
+
 `RESUME line number `
 
-To continue program execution after an error-recovery procedure has been performed.
+## Comments
 
 Any one of the four formats shown above may be used, depending upon where execution is to resume:
 
@@ -12,6 +19,8 @@ Any one of the four formats shown above may be used, depending upon where execut
 - `RESUME line number` Execution resumes at the specified line number.
 
 A `RESUME` statement that is not in an error trapping routine causes a `RESUME without error` message to be printed.
+
+## Example
 
 ```vb
 10 ON ERROR GOTO 900

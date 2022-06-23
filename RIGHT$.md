@@ -1,12 +1,22 @@
+To return the rightmost *n* characters of string *x$*.
+
+## Syntax
+
 `RIGHT$(x$,n)`
 
-To return the rightmost `n` characters of string `x$`.
+## Comments
 
-If `n` is equal to or greater than `LEN(x$)`, `RIGHT$` returns `x$`. If `n` equals zero, the null string (length zero) is returned (see the `MID$` and `LEFT$` functions).
+If *n* is equal to or greater than [LEN](LEN)`(x$)`, `RIGHT$` returns *x$*. If *n* equals zero, the null string (length zero) is returned (see the `MID$` and [LEFT$](LEFT$) functions).
+
+## Example
 
 ```vb
-A$ = "DISK BASIC"
-PRINT RIGHT$(A$, 5)
+10 A$ = "DISK BASIC"
+10 PRINT RIGHT$(A$, 5)
 ```
 
-Prints the rightmost five characters (`BASIC`) in the `A$` string.
+```text
+ BASIC
+```
+
+Prints the rightmost five characters in the A$ string.

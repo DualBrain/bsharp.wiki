@@ -3,6 +3,7 @@
 * [ABS](ABS)
 * [ASC](ASC)
 * [ATN](ATN)
+* [AUTO](AUTO)
 
 ## BEEP
 

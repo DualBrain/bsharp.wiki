@@ -1,10 +1,16 @@
+To allow [DATA](DATA) statements to be reread from a specified line.
+
+## Syntax
+
 `RESTORE[line number]`
 
-To allow `DATA` statements to be reread from a specified line.
+## Comments
 
-If `line number` is specified, the next `READ` statement accesses the first item in the specified `DATA` statement.
+If *line number* is specified, the next [READ](READ) statement accesses the first item in the specified [DATA](DATA) statement.
 
-If `line number` is omitted, the next `READ` statement accesses the first item in the first `DATA` statement.
+If *line number* is omitted, the next [READ](READ) statement accesses the first item in the first [DATA](DATA) statement.
+
+## Example
 
 ```vb
 READ A, B, C
