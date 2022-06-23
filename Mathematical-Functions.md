@@ -1,3 +1,7 @@
+# Appendix B
+
+## Mathematical Functions
+
 Mathematical functions not intrinsic to BASIC can be calculated as follows:
 
 Function | BASIC Equivalent
