@@ -1,12 +1,16 @@
+To enable error trapping and specify the first line of the error-handling subroutine.
+
+## Syntax
+
 `ON ERROR GOTO line number`
 
-To enable error trapping and specify the first line of the error-handling subroutine.
+## Comments
 
 Once error trapping has been enabled, all errors detected by BASIC, including direct mode errors, (for example, syntax errors) cause BASIC to branch to the line in the program which begins the specified error-handling subroutine.
 
-BASIC branches to the line specified by the `ON ERROR` statement until a `RESUME` statement is found.
+BASIC branches to the line specified by the `ON ERROR` statement until a [RESUME](RESUME) statement is found.
 
-If line number does not exist, an `Undefined line` error results.
+If *line number* does not exist, an `Undefined line` error results.
 
 To disable error trapping, execute the following statement:
 
@@ -20,6 +24,8 @@ An `ON ERROR GOTO 0` statement in an error-trapping subroutine causes BASIC to s
 
 If an error occurs during execution of an error-handling subroutine, the BASIC error message is printed and execution terminated. Error trapping does not occur within the error-handling subroutine.
 
+## Example
+
 ```vb
 10 ON ERROR GOTO 1000
 20 '...
@@ -29,6 +35,6 @@ If an error occurs during execution of an error-handling subroutine, the BASIC e
 1020 RESUME NEXT
 ```
 
-Line 1010 prints the type and location of the error on the screen (see the `ERR` and `ERL` variables).
+Line 1010 prints the type and location of the error on the screen (see the [ERR](ERR) and [ERL](ERL) variables).
 
 Line 1020 causes program execution to continue with the line following the error.

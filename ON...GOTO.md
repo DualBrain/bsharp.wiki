@@ -1,15 +1,22 @@
-`ON expression GOTO line numbers`
-`ON expression GOSUB line numbers`
-
 To branch to one of several specified line numbers, depending on the value returned when an expression is evaluated.
 
-In the `ON...GOTO` statement, the value of expression determines which line number in the list will be used for branching. For example, if the value is `3`, the third line number in the list will be destination of the branch. If the value is a non-integer, the fractional portion is rounded.
+## Syntax
+
+`ON expression GOTO line numbers`
+
+`ON expression GOSUB line numbers`
+
+## Comments
+
+In the `ON...GOTO` statement, the value of expression determines which line number in the list will be used for branching. For example, if the value is 3, the third line number in the list will be destination of the branch. If the value is a non-integer, the fractional portion is rounded.
 
 In the `ON...GOSUB` statement, each line number in the list must be the first line number of a subroutine.
 
 If the value of expression is zero or greater than the number of items in the list (but less than or equal to 255), BASIC continues with the next executable statement.
 
 If the value of expression is negative, or greater than 255, an `Illegal function call` error occurs.
+
+## Examples
 
 ```vb
 100 IF R < 1 OR R > 4 THEN PRINT "ERROR" : END
