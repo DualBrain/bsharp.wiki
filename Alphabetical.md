@@ -2,7 +2,7 @@
 
 [ABS](ABS), [ASC](ASC), [ATN](ATN), [AUTO](AUTO)
 
-## BEEP
+## B
 
 [BEEP](BEEP), [BLOAD](BLOAD), [BSAVE](BSAVE)
 
