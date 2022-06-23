@@ -12,17 +12,17 @@ The following special characters and terminal keys are recognized by BASIC:
 
 Character | Description
 -- | --
-  | Blank.
+SPACE | Blank.
 = | Equal sign or assignment symbol.
-+ | Plus sign or string concatenation.
-- | Minus sign.
-* | Asterisk or multiplication symbol.
+\+ | Plus sign or string concatenation.
+\- | Minus sign.
+\* | Asterisk or multiplication symbol.
 / | Slash or division symbol.
 ^ | Caret, exponentiation symbol, or CTRL key.
 ( | Left parenthesis.
 ) | Right parenthesis.
 % | Percent or integer declaration.
-# | Number sign or double-precision declaration.
+\# | Number sign or double-precision declaration.
 $ | Dollar sign or string declaration.
 ! | Exclamation point or single-precision declaration.
 [ | Left bracket.
@@ -36,8 +36,8 @@ $ | Dollar sign or string declaration.
 & | Ampersand or descriptor for hexadecimal and octal number conversion.
 ? | Question mark.
 < | Less than symbol.
-> | Greater than symbol.
-\ | Backslash or integer division symbol.
+\> | Greater than symbol.
+\\ | Backslash or integer division symbol.
 @ | "At" sign.
 _ | Underscore.
 BACKSPACE | Deletes last character typed.
