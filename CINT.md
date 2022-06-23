@@ -1,15 +1,29 @@
+To round numbers with fractional portions to the next whole number or integer. 
+
+## Syntax
+
 `CINT(x)`
 
-To round numbers with fractional portions to the next whole number or integer. If `x` is not within the  range of `-32768` to `32767`, an `Overflow` error occurs. See the [FIX](fix) and [INT](int) functions, both of which return integers. See the [CDBL](cdbl) and [CSNG](csng) functions for converting numbers to the double-precision and single-precision data types, respectively.
+## Comments
 
-**Examples:**
+If `x` is not within the  range of `-32768` to `32767`, an `Overflow` error occurs. See the [FIX](FIX) and [INT](INT) functions, both of which return integers.
+
+## Examples:
 
 ```vb
 PRINT CINT(45.67)
 ```
 
+```text
+ 46
+```
+
 45.67 is rounded up to 46.
 
-**See Also:**
+## Note
 
-* [PRINT](PRINT)
+ See the [CDBL](CDBL) and [CSNG](CSNG) functions for converting numbers to the double-precision and single-precision data types, respectively.
+
+## See Also
+
+* [PRINT](PRINT), [FIX](FIX), [INT](INT), [CDBL](CDBL), [CSNG](CSNG)

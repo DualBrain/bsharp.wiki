@@ -1,14 +1,20 @@
+To return a string of *x* characters read from the keyboard, or from *file number*.
+
+## Syntax
+
 `INPUT$(x[,[#]file number)]`
 
-To return a string of `x` characters read from the keyboard, or from `file number`.
+## Comments
 
 If the keyboard is used for input, no characters will appear on the screen. All control characters (except CTRL-BREAK) are passed through. CTRL-BREAK interrupts the execution of the `INPUT$` function.
 
-The `INPUT$` function is preferred over `INPUT` and `LINE INPUT` statements for reading communications files, because all ASCII characters may be significant in communications. `INPUT` is the least desirable because input stops when a comma or carriage return is seen. `LINE INPUT` terminates when a carriage return is seen.
+The `INPUT$` function is preferred over [INPUT](INPUT) and [LINE INPUT](LINE-INPUT) statements for reading communications files, because all ASCII characters may be significant in communications. [INPUT](INPUT) is the least desirable because input stops when a comma or carriage return is seen. [LINE INPUT](LINE-INPUT) terminates when a carriage return is seen.
 
-`INPUT$` allows all characters read to be assigned to a string. `INPUT$` will return `x` characters from the file number or keyboard.
+`INPUT$` allows all characters read to be assigned to a string. `INPUT$` will return *x* characters from the file number or keyboard.
 
-For more information about communications, refer to Appendix F in the GW-BASIC User's Guide.
+For more information about communications, refer to Appendix F in the BASIC User's Guide.
+
+## Examples
 
 The following example lists the contents of a sequential file in hexadecimal.
 

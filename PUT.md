@@ -10,6 +10,6 @@ The largest possible record number is `232-1`. This will allow you to have large
 
 The `PRINT#`, `PRINT# USING`, `LSET`, `RSET`, or `WRITE#` statements may be used to put characters in the random file buffer before a `PUT` statement.
 
-In the case of `WRITE#`, GW-BASIC pads the buffer with spaces up to an enter.
+In the case of `WRITE#`, BASIC pads the buffer with spaces up to an enter.
 
 Any attempt to read or write past the end of the buffer causes a `Field overflow` error.

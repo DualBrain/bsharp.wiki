@@ -1,11 +1,25 @@
+To return the absolute value of the expression `n`.
+
+## Syntax
+
 `ABS(n)`
 
-To return the absolute value of the expression `n`. `n` must be a numeric expression.
+## Comments
 
-**Example:**
+`n` must be a numeric expression.
+
+## Example
 
 ```vb
-PRINT ABS(7*(-5))
+10 PRINT ABS(7*(-5))
+```
+
+```text
+ 35
 ```
 
 Prints `35` as the result of the action.
+
+## See Also
+
+* [PRINT](PRINT)

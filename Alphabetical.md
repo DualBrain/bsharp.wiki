@@ -4,18 +4,31 @@
 * [ASC](ASC)
 * [ATN](ATN)
 
+## BEEP
+
+* [BEEP](BEEP)
+* [BLOAD](BLOAD)
+* [BSAVE](BSAVE)
+
 ## C
  
+* [CALL](CALL) 
 * [CDBL](CDBL)
+* [CHAIN](CHAIN)
 * [CHDIR](CHDIR)
 * [CHR$](CHR$)
 * [CINT](CINT)
+* [CIRCLE](CIRCLE)
 * [CLEAR](CLEAR)
 * [CLOSE](CLOSE)
 * [CLS](CLS)
+* [COLOR](COLOR)
+* [COM(n)](COM(n))
 * [COMMON](COMMON)
+* [CONT](CONT)
 * [COS](COS)
 * [CSNG](CSNG)
+* [CSRLIN](CSRLIN)
 * [CVD](CVD)
 * [CVI](CVI)
 * [CVS](CVS)
@@ -25,29 +38,38 @@
 * [DATA](DATA)
 * [DATE$](DATE$)
 * [DEF FN](DEF-FN)
+* [DEF SEG](DEF-SEG)
+* [DEF USR](DEF-USR)
 * [DEFDBL](DEFDBL)
 * [DEFINT](DEFINT)
 * [DEFSNG](DEFSNG)
 * [DEFSTR](DEFSTR)
+* [DELETE](DELETE)
 * [DIM](DIM)
 * [DO...LOOP](DO...LOOP)
+* [DRAW](DRAW)
  
 ## E
  
+* [EDIT](EDIT)
 * [END](END)
 * [ENVIRON](ENVIRON)
 * [ENVIRON$](ENVIRON$)
 * [EOF](EOF)
-* [ERASE](ERASE)
 * [EQV](EQV)
+* [ERASE](ERASE)
+* [ERDEV](ERDEV)
+* [ERDEV$](ERDEV$)
 * [ERL](ERL)
 * [ERR](ERR)
 * [ERROR](ERROR)
 * [EXP](EXP)
+* [EXTERR](EXTERR)
  
 ## F
  
 * [FIELD](FIELD)
+* [FILES](FILES)
 * [FIX](FIX)
 * [FOR...NEXT](FOR...NEXT)
 * [FRE](FRE)
@@ -55,6 +77,7 @@
 ## G
  
 * [GET](GET)
+* [GET#](GET#)
 * [GOSUB](GOSUB)
 * [GOTO](GOTO)
  
@@ -65,14 +88,20 @@
 ## I
  
 * [IF...THEN](IF...THEN)
+* [INKEY$](INKEY$)
 * [IMP](IMP)
+* [INPUT](INPUT)
 * [INPUT#](INPUT#)
 * [INPUT$](INPUT$)
 * [INSTR](INSTR)
 * [INT](INT)
+* [IOCTL](IOCTL)
+* [IOCTL$](IOCTL$)
  
 ## K
- 
+
+* [KEY](KEY)
+* [KEY(n)](KEY(n))
 * [KILL](KILL)
  
 ## L

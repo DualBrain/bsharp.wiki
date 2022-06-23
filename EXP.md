@@ -1,6 +1,10 @@
+To return `e` (the base of natural logarithms) to the power of `x`.
+
+## Syntax
+
 `EXP(x)`
 
-To return `e` (the base of natural logarithms) to the power of `x`.
+## Comments
 
 `x` must be less than `88.02969`.
 
@@ -8,13 +12,15 @@ If `EXP` overflows, the `Overflow` error message appears; machine infinity with 
 
 `EXP(x)` is calculated in single precision.
 
+## Example
+
 ```vb
 10 X = 5 
 20 PRINT EXP(X - 1) 
 ```
 
-Output:
-
-`54.59815`
+```text
+ 54.59815
+``` 
 
 Prints the value of `e` to the 4th power.

@@ -17,4 +17,4 @@ This statement is similar to, but not the same as `SIN(x)`, which returns a trig
 20 ON SGN(X)+2 GOTO 100, 200, 300
 ```
 
-GW-BASIC branches to 100 if `X` is negative, 200 if `X` is 0, and 300 if `X` is positive.
+BASIC branches to 100 if `X` is negative, 200 if `X` is 0, and 300 if `X` is positive.

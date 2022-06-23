@@ -1,10 +1,24 @@
+To convert *x* to a single-precision number.
+
+## Syntax
+
 `CSNG(x)`
 
-To convert 1x1 to a single-precision number.  `x` must be a numeric expression (see the `CINT` and `CDBL` functions).
+## Comments
 
-**Example:**
+*x* must be a numeric expression (see the [CINT](CINT) and [CDBL](CDBL) functions).
+
+## Example
 
 ```vb
-A#=975.3421222#
-PRINT A#; CSNG(A#)
+10 A#=975.3421222#
+20 PRINT A#; CSNG(A#)
 ```
+
+```text
+ 975.3421222 975.3421
+```
+
+## See Also
+
+* [PRINT](PRINT), [CINT](CINT), [CDBL](CDBL)

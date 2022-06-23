@@ -83,7 +83,7 @@ If the file is opened as `OUTPUT`, attempts to read the file result in `Bad file
 
 Opening a file for `OUTPUT` or `APPEND` fails, if the file is already open in any mode.
 
-Since it is possible to reference the same file in a subdirectory via different paths, it is nearly impossible for GW-BASIC to know that it is the same file simply by looking at the path. For this reason, GW-BASIC does not let you open the file for `OUTPUT` or `APPEND` if it is on the same disk, even if the path is different. For example if `mary` is your working directory, the following statements all refer to the same file:
+Since it is possible to reference the same file in a subdirectory via different paths, it is nearly impossible for BASIC to know that it is the same file simply by looking at the path. For this reason, BASIC does not let you open the file for `OUTPUT` or `APPEND` if it is on the same disk, even if the path is different. For example if `mary` is your working directory, the following statements all refer to the same file:
 
 ```vb
 OPEN "REPORT"

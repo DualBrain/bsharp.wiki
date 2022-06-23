@@ -7,7 +7,7 @@ In the `ON...GOTO` statement, the value of expression determines which line numb
 
 In the `ON...GOSUB` statement, each line number in the list must be the first line number of a subroutine.
 
-If the value of expression is zero or greater than the number of items in the list (but less than or equal to 255), GW-BASIC continues with the next executable statement.
+If the value of expression is zero or greater than the number of items in the list (but less than or equal to 255), BASIC continues with the next executable statement.
 
 If the value of expression is negative, or greater than 255, an `Illegal function call` error occurs.
 

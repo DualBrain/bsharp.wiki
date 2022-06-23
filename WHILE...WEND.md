@@ -6,7 +6,7 @@ WEND
 
 To execute a series of statements in a loop as long as a given condition is true.
 
-If expression is nonzero (true), loop statements are executed until the `WEND` statement is encountered. GW-BASIC then returns to the `WHILE` statement and checks expression. If it is still true, the process is repeated.
+If expression is nonzero (true), loop statements are executed until the `WEND` statement is encountered. BASIC then returns to the `WHILE` statement and checks expression. If it is still true, the process is repeated.
 
 If it is not true, execution resumes with the statement following the `WEND` statement.
 
