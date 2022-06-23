@@ -1,8 +1,14 @@
+To convert numeric values to string values.
+
+## Syntax
+
 `MKI$(integer expression)`
+
 `MKS$(single-precision expression)`
+
 `MKD$(double-precision expression)`
 
-To convert numeric values to string values.
+## Comments
 
 `MKI$` converts an integer to a 2-byte string.
 
@@ -10,9 +16,11 @@ To convert numeric values to string values.
 
 `MKD$` converts a double-precision number to an 8-byte string.
 
-Any numeric value placed in a random file buffer with a `LSET` or a `RSET` statement must be converted to a string (see `CVI`, `CVS`, `CVD` for the complementary functions).
+Any numeric value placed in a random file buffer with a [LSET](LSET) or a [RSET](RSET) statement must be converted to a string (see [CVI](CVI), [CVS](CVS), [CVD](CVD) for the complementary functions).
 
-These functions differ from `STR$` because they change the interpretations of the bytes, not the bytes themselves.
+These functions differ from [STR$](STR$) because they change the interpretations of the bytes, not the bytes themselves.
+
+## Example
 
 ```vb
 90 AMT=(K+T)

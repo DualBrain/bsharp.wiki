@@ -111,16 +111,27 @@
 * [LEFT$](LEFT$)
 * [LEN](LEN)
 * [LET](LET)
+* [LINE](LINE)
+* [LINE INPUT](LINE-INPUT)
 * [LINE INPUT#](LINE-INPUT#)
+* [LIST](LIST)
+* [LLIST](LLIST)
+* [LOAD](LOAD)
 * [LOC](LOC)
+* [LOCATE](LOCATE)
 * [LOCK](LOCK)
 * [LOF](LOF)
 * [LOG](LOG)
+* [LPOS](LPOS)
+* [LPRINT](LPRINT)
+* [LPRINT USING](LPRINT-USING)
 * [LSET](LSET)
  
 ## M
  
+* [MERGE](MERGE)
 * [MID$](MID$)
+* [MID$ Statement](MID$-Statement)
 * [MKD$](MKD$)
 * [MKDIR](MKDIR)
 * [MKI$](MKI$)
@@ -130,7 +141,9 @@
 ## N
  
 * [NAME](NAME)
+* [NEW](NEW)
 * [NOT](NOT)
+* [NEXT](NEXT)
  
 ## O
  
