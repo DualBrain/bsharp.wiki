@@ -1,29 +1,32 @@
-`IF expression[,] THEN statement(s)[,][ELSE statement(s)]`
-`IF expression[,] GOTO line number[[,] ELSE statement(s)]`
-`IF expression[,] THEN statement(s)[,][ELSE statement(s)]`
-`IF expression[,] GOTO line number[[,] ELSE statement(s)]`
-
 To make a decision regarding program flow based on the result returned by an expression.
 
-If the result of expression is nonzero (logical true), the `THEN` or `GOTO line number` is executed.
+## Syntax
 
-If the result of expression is zero (false), the `THEN` or `GOTO line number` is ignored and the `ELSE` `line number`, if present, is executed. Otherwise, execution continues with the next executable statement. A comma is allowed before `THEN` and `ELSE`.
+`IF expression[,] THEN statement(s)[,][ELSE statement(s)]`
 
-`THEN` and `ELSE` may be followed by either a `line number` for branching, or one or more statements to be executed.
+`IF expression[,] GOTO line number[[,] ELSE statement(s)]`
 
-`GOTO` is always followed by a `line number`.
+## Comments
 
-If the statement does not contain the same number of `ELSE`'s and `THEN`'s `line number`, each `ELSE` is matched with the closest unmatched `THEN`. For example:
+If the result of expression is nonzero (logical true), the `THEN` or [GOTO](GOTO) *line number* is executed.
+
+If the result of expression is zero (false), the `THEN` or [GOTO] *line number* is ignored and the `ELSE` *line number*, if present, is executed. Otherwise, execution continues with the next executable statement. A comma is allowed before `THEN` and `ELSE`.
+
+`THEN` and `ELSE` may be followed by either a *line number* for branching, or one or more statements to be executed.
+
+[GOTO](GOTO) is always followed by a *line number*.
+
+If the statement does not contain the same number of `ELSE`'s and `THEN`'s *line number*, each `ELSE` is matched with the closest unmatched `THEN`. For example:
 
 `IF A=B THEN IF B=C THEN PRINT "A=C" ELSE PRINT "A < > C"`
 
 will not print `"A < > C"` when `A < > B`.
 
-If an `IF...THEN` statement is followed by a `line number` in the direct mode, an `Undefined line number` error results, unless a statement with the specified `line number` was previously entered in the indirect mode.
+If an `IF...THEN` statement is followed by a *line number* in the direct mode, an `Undefined line number` error results, unless a statement with the specified *line number* was previously entered in the indirect mode.
 
 Because `IF...THEN...ELSE` is all one statement, the `ELSE` clause cannot be on a separate line. It must be all on one line.
 
-**Nesting of `IF` Statements**
+## Nesting of `IF` Statements
 
 `IF...THEN...ELSE` statements may be nested. Nesting is limited only by the length of the line. For example, the following is a legal statement:
 
@@ -33,7 +36,7 @@ Because `IF...THEN...ELSE` is all one statement, the `ELSE` clause cannot be on 
 200 ELSE PRINT "EQUAL"
 ```
 
-**Testing Equality**
+## Testing Equality
 
 When using `IF` to test equality for a value that is the result of a floating-point computation, remember that the internal representation of the value may not be exact. Therefore, test against the range over which the accuracy of the value may vary.
 
@@ -46,7 +49,7 @@ This test returns true if the value of `A` is `1.0` with a relative error of les
 The following statement gets record number `N`, if `N` is not zero.
 
 ```vb
-IF N THEN GET#1, N
+200 IF N THEN GET#1, N
 ```
 
 In the following example, a test determines if `N` is greater than `10` and less than `20`. If `N` is within this range, `DB` is calculated and execution branches to line `300`. If `N` is not within this range, execution continues with line `110`.

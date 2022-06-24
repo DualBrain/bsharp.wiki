@@ -1,1 +1,0 @@
-Converts a numeric expression to long-integer format, rouding off any fractional part. For a decimal portion that is exactly .5, if the integer portion of x is even, the function rounds down. If it is odd, the function rounds up.  (See [CINT](cint).)
