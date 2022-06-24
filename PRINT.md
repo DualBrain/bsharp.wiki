@@ -22,9 +22,9 @@ BASIC divides the line into print zones of 14 spaces. The position of each item 
 
 | Separator | Print Position |
 | --------- | -------------- |
-| , | Beginning of next zone |
-| ; | Immediately after last value |
-| space(s) | Immediately after last value |
+| ,         | Beginning of next zone |
+| ;         | Immediately after last value |
+| space(s)  | Immediately after last value |
 
 If a comma, semicolon, or SPC or TAB function ends an expression list, the next `PRINT` statement begins printing on the same line, accordingly spaced. If the expression list ends without a comma, semicolon, or [SPC](SPC) or [TAB](TAB) function, a carriage return is placed at the end of the lines (BASIC places the cursor at the beginning of the next line).
 
