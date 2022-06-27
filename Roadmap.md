@@ -8,20 +8,24 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 
 * implement a full screen editor in the REPL (ex. MMBASIC)
 * add support for arrays
+* add support for different numeric types; currently only supports INT32
+* add support for numeric suffix types
 * [CLEAR](CLEAR)
 * [CLS](CLS)
 * [DATA](DATA)
 * [DEF FN](DEF-FN)
-* [DIM](DIM)
+* [DIM](DIM) array
 * [GOSUB](GOSUB)
 * [GOTO](GOTO) *line number*
 * [INPUT](INPUT)
 * [INSTR](INSTR) (NOTE: Partially implemented; need overloading/optional params.)
 * [LBOUND](LBOUND)
-* [LET](LET) (Note: Partially implemented)
+* [LET](LET) variable initialization
 * [MID$](MID$) function (NOTE: Partially implemented; need overloading/optional params.)
 * [MID$](MID$) statement
+* [OPTION BASE](OPTION-BASE)
 * [READ](READ)
+* [REDIM](REDIM)
 * [REM](REM)
 * [RETURN](RETURN)
 * [SAVE](SAVE) command
@@ -45,6 +49,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 * [CLS](CLS) command
 * [CONST](CONST)
 * [COS](COS)
+* [DIM](DIM) `DIM a = "initial value"` (making it a string in this example)
 * [EDIT](EDIT) command
 * [END](END)
 * [EQV](EQV)
@@ -59,6 +64,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 * [LCASE$](LCASE$)
 * [LEFT$](LEFT$)
 * [LEN](LEN)
+* [LET](LET) assign value to existing variable
 * [LIST](LIST) command
 * [LOAD](LOAD) command
 * [LOG](LOG)
