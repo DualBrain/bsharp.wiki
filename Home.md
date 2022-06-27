@@ -4,6 +4,8 @@ A BASIC language and compiler for .NET.
 
 *Currently the project is in early development; however, it is completely open source and developed in the open.  Feel free to download the project files and build a local copy for yourself.  With that said, the goal is to eventually have stable releases as the project continues to progress.*
 
+*To follow along with the progress, please reference the [Roadmap](Roadmap) and [Differences](Differences) documents.*
+
 ## Language Reference
 
 The first part *(this document)* describes the elements of the BASIC language and the syntax and grammer that applies to the language. The second part is the Keywords ([Alphabetical](Alphabetical)) section containing all of the built in commands and functions available (with examples).

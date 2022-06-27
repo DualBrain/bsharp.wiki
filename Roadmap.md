@@ -4,7 +4,7 @@ Future updates for planned releases will be maintained here as the project progr
 
 ## 0.0.1-beta
 
-Right now considering mainly focusing on [Dartmouth '1964](Dartmouth) and[MBASIC](MBASIC) 4K as a starting point (with some bonuses).  Additionally, the focus is on the interpreter side with the .NET compiler catching up as a second phase.
+Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC) as inspiration for a starting point (with some bonuses).  Additionally, the focus is on the interpreter side with the .NET compiler catching up as a second phase.
 
 * ~~`+ - * / \ ^ () = < > >= <= <>`~~
 * ~~Operator Precedence ([IMP](IMP), [EQV](EQV), [XOR](XOR), [OR](OR), [AND](AND), [NOT](NOT), `= > >= < <= <>`, `+ - binary`, [MOD](MOD), `\`, `* /`, `+ - unary`, `^`)~~
@@ -35,7 +35,7 @@ Right now considering mainly focusing on [Dartmouth '1964](Dartmouth) and[MBASIC
 * [LEFT$](LEFT$)
 * [LET](LET) (Note: Partially implemented)
 * ~~[LIST](LIST) command~~
-* [LOAD](LOAD) command
+* ~~[LOAD](LOAD) command~~
 * [LOG](LOG)
 * ~~[MOD](MOD)~~
 * ~~[NEW](NEW) command~~
@@ -56,6 +56,7 @@ Right now considering mainly focusing on [Dartmouth '1964](Dartmouth) and[MBASIC
 * ~~[SPC](SPC)~~
 * [SQR](SQR)
 * [STOP](STOP)
+* [SYSTEM](SYSTEM)
 * ~~[SYSTEM](SYSTEM) command~~
 * ~~[TAB](TAB)~~
 * [TAN](TAN)
