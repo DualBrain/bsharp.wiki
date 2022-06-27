@@ -52,7 +52,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 * [FOR](FOR)
 * [FUNCTION](FUNCTION)
 * [GOTO](GOTO) *label*
-* [HEX$][HEX$]
+* [HEX$](HEX$)
 * [IF...THEN](IF...THEN)
 * [IMP](IMP)
 * [INT](INT)
