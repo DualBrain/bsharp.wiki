@@ -8,58 +8,74 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 
 * ~~`+ - * / \ ^ () = < > >= <= <>`~~
 * ~~Operator Precedence ([IMP](IMP), [EQV](EQV), [XOR](XOR), [OR](OR), [AND](AND), [NOT](NOT), `= > >= < <= <>`, `+ - binary`, [MOD](MOD), `\`, `* /`, `+ - unary`, `^`)~~
-* [ABS](ABS)
+* ~~[ABS](ABS)~~
 * ~~[AND](AND)~~
-* [ATN](ATN)
+* ~~[ASC](ASC)~~
+* ~~[ATN](ATN)~~
+* ~~[CHR$](CHR$)~~
 * [CLEAR](CLEAR)
 * [CLS](CLS)
 * ~~[CLS](CLS) command~~
 * ~~[CONST](CONST)~~
-* [COS](COS)
+* ~~[COS](COS)~~
 * [DATA](DATA)
 * [DEF FN](DEF-FN)
 * [DIM](DIM)
 * ~~[EDIT](EDIT) command~~
 * ~~[END](END)~~
 * ~~[EQV](EQV)~~
-* [EXP](EXP)
+* ~~[EXP](EXP)~~
 * ~~[FOR](FOR)~~
 * ~~[FUNCTION](FUNCTION)~~
 * [GOSUB](GOSUB)
 * [GOTO](GOTO) *line number*
 * ~~[GOTO](GOTO) *label*~~
+* ~~[HEX$][HEX$]~~
 * ~~[IF...THEN](IF...THEN)~~
 * [INPUT](INPUT)
 * ~~[IMP](IMP)~~
-* [INT](INT)
-* [LEFT$](LEFT$)
+* [INSTR](INSTR) (NOTE: Partially implemented; need overloading/optional params.)
+* ~~[INT](INT)~~
+* [LBOUND](LBOUND)
+* ~~[LCASE$](LCASE$)~~
+* ~~[LEFT$](LEFT$)~~
+* ~~[LEN](LEN)~~
 * [LET](LET) (Note: Partially implemented)
 * ~~[LIST](LIST) command~~
 * ~~[LOAD](LOAD) command~~
-* [LOG](LOG)
+* ~~[LOG](LOG)~~
+* [MID$](MID$) function (NOTE: Partially implemented; need overloading/optional params.)
+* [MID$](MID$) statement
 * ~~[MOD](MOD)~~
 * ~~[NEW](NEW) command~~
 * ~~[NEXT](NEXT)~~
 * ~~[NOT](NOT)~~
+* ~~[OCT$](OCT$)~~
 * ~~[OR](OR)~~
 * ~~[PRINT](PRINT)~~
 * ~~[QUIT](QUIT) command~~
 * [READ](READ)
 * [REM](REM)
 * [RETURN](RETURN)
-* [RIGHT$](RIGHT)
-* [RND](RND)
+* ~~[RIGHT$](RIGHT)~~
+* ~~[RND](RND)~~
 * ~~[RUN](RUN) command~~
 * [SAVE](SAVE) command
-* [SGN](SGN)
-* [SIN](SIN)
+* ~~[SGN](SGN)~~
+* ~~[SIN](SIN)~~
+* ~~[SPACE$](SPACE$)~~
 * ~~[SPC](SPC)~~
-* [SQR](SQR)
+* ~~[SQR](SQR)~~
 * [STOP](STOP)
+* ~~[STR$](STR$)~~
+* ~~[STRING$](STRING$)~~
 * [SYSTEM](SYSTEM)
 * ~~[SYSTEM](SYSTEM) command~~
 * ~~[TAB](TAB)~~
-* [TAN](TAN)
+* ~~[TAN](TAN)~~
+* [UBOUND](UBOUND)
+* ~~[UCASE$](UCASE$)~~
+* ~~[VAL](VAL)~~
 * ~~[WHILE...WEND](WHILE...WEND)~~
 * ~~[XOR](XOR)~~
 * ~~allow line numbers~~
