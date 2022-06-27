@@ -9,26 +9,25 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 * implement a full screen editor in the REPL (ex. MMBASIC)
 * add support for arrays
 * add support for different numeric types; currently only supports INT32
-* add support for numeric suffix types
+* add support for numeric suffix types (beyond string `$`)
 * [CLEAR](CLEAR)
 * [CLS](CLS)
 * [DATA](DATA)
 * [DEF FN](DEF-FN)
-* [DIM](DIM) array
+* [DIM](DIM) *array*
 * [GOSUB](GOSUB)
 * [GOTO](GOTO) *line number*
 * [INPUT](INPUT)
 * [INSTR](INSTR) (NOTE: Partially implemented; need overloading/optional params.)
 * [LBOUND](LBOUND)
-* [LET](LET) variable initialization
-* [MID$](MID$) function (NOTE: Partially implemented; need overloading/optional params.)
-* [MID$](MID$) statement
+* [MID$](MID$) *function* (NOTE: Partially implemented; need overloading/optional params.)
+* [MID$](MID$) *statement*
 * [OPTION BASE](OPTION-BASE)
 * [READ](READ)
 * [REDIM](REDIM)
 * [REM](REM)
 * [RETURN](RETURN)
-* [SAVE](SAVE) command
+* [SAVE](SAVE) *command*
 * [STOP](STOP)
 * [SYSTEM](SYSTEM)
 * [UBOUND](UBOUND)
@@ -36,9 +35,10 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 
 ### DONE
 
-* allow line numbers
+* allow *line numbers*
 * support *labels*
-* case insensitive
+* case-insensitive
+* [LET](LET) is optional; however, variable types are currently *inferred* based on initial expression type (determined)
 * `+ - * / \ ^ () = < > >= <= <>`
 * Operator Precedence ([IMP](IMP), [EQV](EQV), [XOR](XOR), [OR](OR), [AND](AND), [NOT](NOT), `= > >= < <= <>`, `+ - binary`, [MOD](MOD), `\`, `* /`, `+ - unary`, `^`)
 * [ABS](ABS)
@@ -46,11 +46,11 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 * [ASC](ASC)
 * [ATN](ATN)
 * [CHR$](CHR$)
-* [CLS](CLS) command
+* [CLS](CLS) *command*
 * [CONST](CONST)
 * [COS](COS)
-* [DIM](DIM) `DIM a = "initial value"` (making it a string in this example)
-* [EDIT](EDIT) command
+* [DIM](DIM) *variable declaration*
+* [EDIT](EDIT) *command*
 * [END](END)
 * [EQV](EQV)
 * [EXP](EXP)
@@ -64,21 +64,21 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 * [LCASE$](LCASE$)
 * [LEFT$](LEFT$)
 * [LEN](LEN)
-* [LET](LET) assign value to existing variable
-* [LIST](LIST) command
-* [LOAD](LOAD) command
+* [LET](LET)
+* [LIST](LIST) *command*
+* [LOAD](LOAD) *command*
 * [LOG](LOG)
 * [MOD](MOD)
-* [NEW](NEW) command
+* [NEW](NEW) *command*
 * [NEXT](NEXT)
 * [NOT](NOT)
 * [OCT$](OCT$)
 * [OR](OR)
 * [PRINT](PRINT)
-* [QUIT](QUIT) command
+* [QUIT](QUIT) *command*
 * [RIGHT$](RIGHT)
 * [RND](RND)
-* [RUN](RUN) command
+* [RUN](RUN) *command*
 * [SGN](SGN)
 * [SIN](SIN)
 * [SPACE$](SPACE$)
@@ -86,7 +86,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 * [SQR](SQR)
 * [STR$](STR$)
 * [STRING$](STRING$)
-* [SYSTEM](SYSTEM) command
+* [SYSTEM](SYSTEM) *command*
 * [TAB](TAB)
 * [TAN](TAN)
 * [UCASE$](UCASE$)
