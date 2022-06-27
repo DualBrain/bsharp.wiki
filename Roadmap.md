@@ -19,7 +19,7 @@ Right now considering mainly focusing on [Dartmouth '1964](Dartmouth) and[MBASIC
 * [DATA](DATA)
 * [DEF FN](DEF-FN)
 * [DIM](DIM)
-* [EDIT](EDIT)
+* ~~[EDIT](EDIT) command~~
 * ~~[END](END)~~
 * ~~[EQV](EQV)~~
 * [EXP](EXP)
@@ -32,7 +32,8 @@ Right now considering mainly focusing on [Dartmouth '1964](Dartmouth) and[MBASIC
 * [INPUT](INPUT)
 * ~~[IMP](IMP)~~
 * [INT](INT)
-* [LET](LET)
+* [LEFT$](LEFT$)
+* [LET](LET) (Note: Partially implemented)
 * ~~[LIST](LIST) command~~
 * [LOAD](LOAD) command
 * [LOG](LOG)
