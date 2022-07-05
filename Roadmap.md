@@ -12,9 +12,9 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [LET](LET) is optional; however, variable types are currently *inferred* based on initial expression type (determined)
 - [X] `+ - * / \ ^ () = < > >= <= <>`
 - [X] Operator Precedence ([IMP](IMP), [EQV](EQV), [XOR](XOR), [OR](OR), [AND](AND), [NOT](NOT), `= > >= < <= <>`, `+ - binary`, [MOD](MOD), `\`, `* /`, `+ - unary`, `^`)
-- [ ] implement a full screen editor in the REPL (ex. MMBASIC)
+- [X] implement a full screen editor in the REPL (ex. MMBASIC)
 - [ ] add support for arrays
-- [ ] add support for different numeric types; currently only supports INT32
+- [X] add support for different numeric types; currently only supports INT32
 - [ ] add support for numeric suffix types (beyond string `$`)
 - [X] [ABS](ABS)
 - [X] [AND](AND)
@@ -36,7 +36,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [FOR](FOR)
 - [X] [FUNCTION](FUNCTION)
 - [ ] [GOSUB](GOSUB)
-- [ ] [GOTO](GOTO) *line number*
+- [X] [GOTO](GOTO) *line number*
 - [X] [GOTO](GOTO) *label*
 - [X] [HEX$](HEX$)
 - [X] [IF...THEN](IF...THEN)
