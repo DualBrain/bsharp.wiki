@@ -53,7 +53,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [LOAD](LOAD) *command*
 - [X] [LOG](LOG)
 - [X] [MID$](MID$) *function*
-- [ ] [MID$](MID$) *statement*
+- [X] [MID$](MID$) *statement*
 - [X] [MOD](MOD)
 - [X] [NEW](NEW) *command*
 - [X] [NEXT](NEXT)
