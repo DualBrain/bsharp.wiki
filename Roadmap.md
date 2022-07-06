@@ -65,7 +65,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [QUIT](QUIT) *command*
 - [ ] [READ](READ)
 - [ ] [REDIM](REDIM)
-- [ ] [REM](REM)
+- [X] [REM](REM)
 - [ ] [RETURN](RETURN) *gosub*
 - [X] [RETURN](RETURN) *result*
 - [X] [RIGHT$](RIGHT)
