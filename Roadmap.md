@@ -42,7 +42,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [IF...THEN](IF...THEN)
 - [X] [IMP](IMP)
 - [ ] [INPUT](INPUT)
-- [ ] [INSTR](INSTR) (NOTE: Partially implemented; need overloading/optional params.)
+- [X] [INSTR](INSTR)
 - [X] [INT](INT)
 - [ ] [LBOUND](LBOUND)
 - [X] [LCASE$](LCASE$)
@@ -52,7 +52,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [LIST](LIST) *command*
 - [X] [LOAD](LOAD) *command*
 - [X] [LOG](LOG)
-- [ ] [MID$](MID$) *function* (NOTE: Partially implemented; need overloading/optional params.)
+- [X] [MID$](MID$) *function*
 - [ ] [MID$](MID$) *statement*
 - [X] [MOD](MOD)
 - [X] [NEW](NEW) *command*
