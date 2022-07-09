@@ -20,6 +20,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [AND](AND)
 - [X] [ASC](ASC)
 - [X] [ATN](ATN)
+- [X] [CHDIR](CHDIR)
 - [X] [CHR$](CHR$)
 - [X] [CLEAR](CLEAR)
 - [X] [CLS](CLS)
@@ -33,9 +34,10 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [END](END)
 - [X] [EQV](EQV)
 - [X] [EXP](EXP)
+- [X] [FILES](FILES)
 - [X] [FOR](FOR)
 - [X] [FUNCTION](FUNCTION)
-- [ ] [GOSUB](GOSUB)
+- [X] [GOSUB](GOSUB)
 - [X] [GOTO](GOTO) *line number*
 - [X] [GOTO](GOTO) *label*
 - [X] [HEX$](HEX$)
@@ -44,6 +46,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [ ] [INPUT](INPUT)
 - [X] [INSTR](INSTR)
 - [X] [INT](INT)
+- [X] [KILL](KILL)
 - [ ] [LBOUND](LBOUND)
 - [X] [LCASE$](LCASE$)
 - [X] [LEFT$](LEFT$)
@@ -54,7 +57,9 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [LOG](LOG)
 - [X] [MID$](MID$) *function*
 - [X] [MID$](MID$) *statement*
+- [X] [MKDIR](MKDIR)
 - [X] [MOD](MOD)
+- [X] [NAME](NAME)
 - [X] [NEW](NEW) *command*
 - [X] [NEXT](NEXT)
 - [X] [NOT](NOT)
@@ -66,12 +71,13 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [ ] [READ](READ)
 - [ ] [REDIM](REDIM)
 - [X] [REM](REM)
-- [ ] [RETURN](RETURN) *gosub*
+- [X] [RETURN](RETURN) *gosub*
 - [X] [RETURN](RETURN) *result*
 - [X] [RIGHT$](RIGHT)
 - [X] [RND](RND)
+- [X] [RMDIR](RMDIR)
 - [X] [RUN](RUN) *command*
-- [ ] [SAVE](SAVE) *command*
+- [X] [SAVE](SAVE) *command*
 - [X] [SGN](SGN)
 - [X] [SIN](SIN)
 - [X] [SPACE$](SPACE$)
