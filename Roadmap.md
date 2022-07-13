@@ -43,7 +43,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [HEX$](HEX$)
 - [X] [IF...THEN](IF...THEN)
 - [X] [IMP](IMP)
-- [ ] [INPUT](INPUT)
+- [X] [INPUT](INPUT)
 - [X] [INSTR](INSTR)
 - [X] [INT](INT)
 - [X] [KILL](KILL)
