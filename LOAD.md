@@ -1,4 +1,4 @@
-To load a file from diskette into memory.
+To load a file from the file system into memory.
 
 ## Syntax
 
