@@ -6,7 +6,7 @@ To load a file from diskette into memory.
 
 ## Comments
 
-*filename* is the filename used when the file was saved. If the extension was omitted, *.BAS* will be used.
+*filename* is the filename used when the file was saved. If the extension was omitted, *.bs* will be used.
 
 `LOAD` closes all open files and deletes all variables and program lines currently residing in memory before it loads the designated program.
 
@@ -20,4 +20,4 @@ If the `r` option is used with `LOAD`, the program runs after it is loaded, and 
 LOAD "STRTRK",R
 ```
 
-Loads the file strtrk.bas and runs it, retaining all open files and variables from a previous program intact.
+Loads the file strtrk.bs and runs it, retaining all open files and variables from a previous program intact.
