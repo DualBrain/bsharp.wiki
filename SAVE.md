@@ -1,4 +1,4 @@
-To save a program file on diskette.
+To save a program file.
 
 ## Syntax
 
