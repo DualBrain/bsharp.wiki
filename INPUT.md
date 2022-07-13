@@ -30,7 +30,7 @@ When an `INPUT` statement is encountered during program execution, the program h
 
 When the operator presses the RETURN key, program execution continues.
 
-`INPUT and [LINE INPUT](LINE-INPUT) statements have built-in [PRINT](PRINT) statements. When an `INPUT`statement with a quoted string is encountered during program execution, the quoted string is printed automatically (see the [PRINT](PRINT) statement).
+`INPUT` and [LINE INPUT](LINE-INPUT) statements have built-in [PRINT](PRINT) statements. When an `INPUT` statement with a quoted string is encountered during program execution, the quoted string is printed automatically (see the [PRINT](PRINT) statement).
 
 The principal difference between the `INPUT` and [LINE INPUT](LINE-INPUT) statements is that [LINE INPUT](LINE-INPUT) accepts special characters (such as commas) within a string, without requiring double quotation marks, while the `INPUT` statement requires double quotation marks.
 
