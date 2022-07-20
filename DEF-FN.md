@@ -4,6 +4,16 @@ To define and name a function written by the user.
 
 `DEF FNname[arguments] expression`
 
+```text
+DEF FNname[(parameterlist)]
+   [statementblock]
+ FNname = expression
+   [statementblock]
+ [EXIT DEF]
+   [statementblock]
+END DEF
+```
+
 ## Comments
 
 *name* must be a legal variable name. This name, preceded by `FN`, becomes the name of the function.
