@@ -11,7 +11,9 @@ will be referring to the original release as "The First".
 - Numeric values could only hold 9-digits of precision, with or without a decimal point. E-notation supported and referred to as "exponent of ten".
 - Math symbols supported: `+-*/^`
 - Supported parens in expressions.
+- Evaluators: `= <> > < >= <=`
 - Arrays are mentioned (and apparently discussed in "Part II"); however, I don't have the documentation for this so not sure of the details.
+- Arrays start at index 1 (note that this is modified in later editions).
 - String constants allowed.
 - Only has support for the simplest version of [IF...THEN](IF...THEN); the [GOTO](GOTO) variant.
 - [LET](LET) required.
@@ -38,7 +40,7 @@ will be referring to the original release as "The First".
 - [END](END)
 - [FOR...NEXT](FOR...NEXT) ' variable required on [NEXT](NEXT)
 - [GOTO](GOTO)
-- [IF...THEN](IF...THEN)
+- [IF...THEN](IF...THEN) *goto*
 - [DEF FN](DEF-FN)
 - [DATA](DATA)
 - [READ](READ)
@@ -59,7 +61,7 @@ will be referring to the original release as "The First".
 - SYSTEM {BASIC|ALGOL}
 - BYE
 
-## "The Second"? circa October 1964
+## "The Second" circa October 1964
 
 ### Specs
 
@@ -83,7 +85,7 @@ will be referring to the original release as "The First".
 - [RETURN](RETURN)
 - [REM](REM)
 - [MAT READ](MAT-READ) A(M, N) ' Read one matrix, dimensions shown.
-- [MAT PRINT](MAT-PRINT) A ' PRint one matrix.
+- [MAT PRINT](MAT-PRINT) A ' Print one matrix.
 - [MAT](MAT) C = A + B ' Add two matrices.
 - [MAT](MAT) C = A - B ' Subtract matrices.
 - [MAT](MAT) C = A * B ' Multiply matrices.
@@ -97,3 +99,43 @@ will be referring to the original release as "The First".
 ## Commands
 
 - SCRATCH ' Similar to NEW except retains *filename*.
+
+## "The Third" circa 1966
+
+### Specs
+
+- `MAT` merged with main from *CARDBASIC*.
+- Added [SGN](SGN) and [RESTORE](RESTORE).
+- Modified [INT](INT) from *toward zero* to *floor*.
+- Introduced [INPUT](INPUT) for *numerical input*.
+- This is also about the time that the concept of "structured" begins to make its way into BASIC by allowing white space indentation.
+
+## "The Fourth" circa 1967
+
+- Added [RANDOMIZE](RANDOMIZE), [ON...GOTO](ON...GOTO), [ON...THEN](ON...THEN) and [TAB](TAB).
+- Introduction of string variables (denoted by appending that `$` character).
+- [INPUT](INPUT) enhanced to support strings.
+- Introduction of the `CHANGE` statements - `CHANGE a$ to a` and `CHANGE a to a$`; which converts between string variable and a numeric array where the 0'th element is the total number of characters (the max index).
+
+## "The Fifth" circa 1970
+
+- Introduction of several file handling keywords.
+- [INPUT](INPUT) enhanced for reading from a file.
+- Mention of `FILES` (not to be confused with [FILES](FILES)). (RESEARCH PENDING)
+- Mention of `RESET`. (RESEARCH PENDING)
+- Added [STR$](STR$), [VAL](VAL), [ASC](ASC), [LOC](LOC), [LOF](LOF), [LEN](LEN), [POS](POS). (RESEARCH PENDING)
+- Mention of `SEG$`. (RESEARCH PENDING)
+- Introduced the use of `&` to concatenate strings.
+- [DEF FN](DEF-FN) enhanced for string support.
+- Mention of `TIM`, `CLK$` and `DAT$`. (RESEARCH PENDING)
+- Introduction of the `'` as an option for [REM](REM).
+
+## "The Sixth" circa September 1971
+
+- Mention of [CHAIN](CHAIN) and [CALL](CALL). (RESEARCH PENDING)
+- Introduction of [SUB...END SUB](SUB...END SUB]. (RESEARCH PENDING)
+- Move to utilize file numbers. (RESEARCH PENDING)
+
+## "The Seventh" circa ????
+
+(RESEARCH PENDING)
