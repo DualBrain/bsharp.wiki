@@ -13,9 +13,9 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] `+ - * / \ ^ () = < > >= <= <>`
 - [X] Operator Precedence ([IMP](IMP), [EQV](EQV), [XOR](XOR), [OR](OR), [AND](AND), [NOT](NOT), `= > >= < <= <>`, `+ - binary`, [MOD](MOD), `\`, `* /`, `+ - unary`, `^`)
 - [X] implement a full screen editor in the REPL (ex. MMBASIC)
-- [ ] add support for arrays
+- add support for arrays
 - [X] add support for different numeric types; currently only supports INT32
-- [ ] add support for numeric suffix types (beyond string `$`)
+- add support for numeric suffix types (beyond string `$`)
 - [X] [ABS](ABS)
 - [X] [AND](AND)
 - [X] [ASC](ASC)
@@ -26,9 +26,9 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [CLS](CLS)
 - [X] [CONST](CONST)
 - [X] [COS](COS)
-- [ ] [DATA](DATA)
+- [DATA](DATA)
 - [X] [DEF FN](DEF-FN)
-- [ ] [DIM](DIM) *array*
+- [DIM](DIM) *array*
 - [X] [DIM](DIM) *variable declaration*
 - [X] [EDIT](EDIT) *command*
 - [X] [END](END)
@@ -47,7 +47,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [INSTR](INSTR)
 - [X] [INT](INT)
 - [X] [KILL](KILL)
-- [ ] [LBOUND](LBOUND)
+- [LBOUND](LBOUND)
 - [X] [LCASE$](LCASE$)
 - [X] [LEFT$](LEFT$)
 - [X] [LEN](LEN)
@@ -68,8 +68,8 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [OR](OR)
 - [X] [PRINT](PRINT)
 - [X] [QUIT](QUIT) *command*
-- [ ] [READ](READ)
-- [ ] [REDIM](REDIM)
+- [READ](READ)
+- [REDIM](REDIM)
 - [X] [REM](REM)
 - [X] [RETURN](RETURN) *gosub*
 - [X] [RETURN](RETURN) *result*
@@ -89,7 +89,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [SYSTEM](SYSTEM)
 - [X] [TAB](TAB)
 - [X] [TAN](TAN)
-- [ ] [UBOUND](UBOUND)
+- [UBOUND](UBOUND)
 - [X] [UCASE$](UCASE$)
 - [X] [VAL](VAL)
 - [X] [WHILE...WEND](WHILE...WEND)
