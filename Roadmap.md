@@ -27,7 +27,7 @@ Right now mainly referencing [Dartmouth '1964](Dartmouth) and [MBASIC 4K](MBASIC
 - [X] [CONST](CONST)
 - [X] [COS](COS)
 - [ ] [DATA](DATA)
-- [ ] [DEF FN](DEF-FN)
+- [X] [DEF FN](DEF-FN)
 - [ ] [DIM](DIM) *array*
 - [X] [DIM](DIM) *variable declaration*
 - [X] [EDIT](EDIT) *command*
