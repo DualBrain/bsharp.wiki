@@ -26,7 +26,7 @@ BASIC divides the line into print zones of 14 spaces. The position of each item 
 | ;         | Immediately after last value |
 | space(s)  | Immediately after last value |
 
-If a comma, semicolon, or SPC or TAB function ends an expression list, the next `PRINT` statement begins printing on the same line, accordingly spaced. If the expression list ends without a comma, semicolon, or [SPC](SPC) or [TAB](TAB) function, a carriage return is placed at the end of the lines (BASIC places the cursor at the beginning of the next line).
+If a comma, semicolon, or [SPC](SPC) or [TAB](TAB) function ends an expression list, the next `PRINT` statement begins printing on the same line, accordingly spaced. If the expression list ends without a comma, semicolon, or [SPC](SPC) or [TAB](TAB) function, a carriage return is placed at the end of the lines (BASIC places the cursor at the beginning of the next line).
 
 A carriage return/line feed is automatically inserted after printing width characters, where width is 40 or 80, as defined in the [WIDTH](WIDTH) statement. This results in two lines being skipped when you print exactly 40 (or 80) characters, unless the `PRINT` statement ends in a semicolon.
 
